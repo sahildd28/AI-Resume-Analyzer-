@@ -9,6 +9,8 @@ Minimal Express API for the AI-Powered Hiring Assistant POC.
 - POST /api/roles → replace roles (accepts array or single object)
 - GET /api/applicants → list applicants (from data/applicants.json)
 - POST /api/applicants → replace applicants (accepts array or single object)
+- POST /api/match → evaluates and cosine based of the code/vectorization done using AI
+- POST /api/match/ai → evluation + certification analysis done by code on top of existing cosine logic to generate proper results
 
 ## Dev
 
@@ -44,6 +46,7 @@ BING_SEARCH_ENDPOINT=https://api.bing.microsoft.com/v7.0/search
 AI_PREFILTER=10            # top-N by cosine before LLM (default 10)
 AI_WEIGHT_SIMILARITY=0.6   # blend weights
 AI_WEIGHT_LLM=0.4
+AI_CERT_DEBUG=1
 ```
 
 2. Verify model access (route):
