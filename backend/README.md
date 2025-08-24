@@ -41,7 +41,7 @@ CHAT_MODEL=gpt-4o-mini
 EMBEDDING_MODEL=text-embedding-3-small
 # Optional override if needed:
 # GITHUB_MODELS_BASE_URL=https://models.inference.ai.azure.com
-BING_SEARCH_KEY=           # optional
+BING_SEARCH_KEY=           # you need azure ai web services api
 BING_SEARCH_ENDPOINT=https://api.bing.microsoft.com/v7.0/search
 AI_PREFILTER=10            # top-N by cosine before LLM (default 10)
 AI_WEIGHT_SIMILARITY=0.6   # blend weights
