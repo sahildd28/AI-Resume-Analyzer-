@@ -1,0 +1,46 @@
+[
+    {
+        "id": "cand-001",
+        "name": "Alice Doe",
+        "email": "alice@example.com",
+        "resumeText": "AI solutions with RAG, Python, Azure OpenAI, vector databases, MLOps.",
+        "skills": [
+            "Python",
+            "LLM",
+            "Vector DB",
+            "Azure"
+        ],
+        "certifications": [
+            "Azure AI Engineer"
+        ],
+        "experienceYears": 6
+    },
+    {
+        "id": "cand-002",
+        "name": "Bob Ray",
+        "email": "bob@example.com",
+        "resumeText": "DevOps, Kubernetes, Terraform, some ML experimentation.",
+        "skills": [
+            "DevOps",
+            "Kubernetes",
+            "Terraform"
+        ],
+        "certifications": [
+            "CKA"
+        ],
+        "experienceYears": 5
+    },
+    {
+        "id": "cand-003",
+        "name": "Cara Lin",
+        "email": "cara@example.com",
+        "resumeText": "NLP, LLM fine-tuning, prompt engineering, Python.",
+        "skills": [
+            "Python",
+            "NLP",
+            "LLM"
+        ],
+        "certifications": [],
+        "experienceYears": 4
+    }
+]

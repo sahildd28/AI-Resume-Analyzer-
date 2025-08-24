@@ -1,0 +1,40 @@
+{
+  "e8bdfb43d9454cf14851a97af54f8597d985d6249320a48c2f8a41fdf52daf28": {
+    "skillsMatch": 90,
+    "certsRelevance": 80,
+    "keywordAlignment": 80,
+    "experienceScore": 65,
+    "overall": 78,
+    "rationale": "The applicant meets most required skills and has relevant preferred skills. Certification is relevant but lacks AWS ML Specialty. Experience is solid but not senior-level.",
+    "risks": [
+      "Missing AWS ML Specialty certification",
+      "Limited experience with Kubernetes"
+    ]
+  },
+  "3be25190eeeda4aee6b4d00a5463d13044538cedf9a8ec261705f9943dbe8005": {
+    "skillsMatch": 25,
+    "certsRelevance": 0,
+    "keywordAlignment": 0,
+    "experienceScore": 55,
+    "overall": 20,
+    "rationale": "The applicant has some relevant skills in Kubernetes but lacks the required skills in Python, LLM, MLOps, and Vector DB. No relevant certifications for the role are present. Experience is somewhat aligned but does not compensate for the skill gaps.",
+    "risks": [
+      "Significant skill gaps in required areas.",
+      "No relevant certifications for AI architecture.",
+      "Lack of experience in AI-specific technologies."
+    ]
+  },
+  "79359709a3802382fcdf36c1a9edf15f04030929ab43ca5f079b1c762ca0ef10": {
+    "skillsMatch": 75,
+    "certsRelevance": 0,
+    "keywordAlignment": 75,
+    "experienceScore": 60,
+    "overall": 52,
+    "rationale": "The applicant has relevant skills in Python and LLM but lacks MLOps and Vector DB experience. No certifications are present, which are significant for the role. Experience is below the preferred range, impacting the overall score.",
+    "risks": [
+      "Missing key required skills (MLOps, Vector DB)",
+      "No relevant certifications",
+      "Limited experience in AI architecture"
+    ]
+  }
+}

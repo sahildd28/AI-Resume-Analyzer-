@@ -1,0 +1,26 @@
+[
+    {
+        "id": "ai-architect",
+        "title": "AI Architect",
+        "summary": "Own AI solution design, MLOps, and stakeholder alignment.",
+        "requiredSkills": [
+            "Python",
+            "LLM",
+            "MLOps",
+            "Vector DB"
+        ],
+        "preferredSkills": [
+            "Azure",
+            "Kubernetes"
+        ],
+        "certifications": [
+            "Azure AI Engineer",
+            "AWS ML Specialty"
+        ],
+        "keywords": [
+            "RAG",
+            "prompt engineering",
+            "evaluation"
+        ]
+    }
+]
