@@ -2,9 +2,15 @@ import OpenAI from "openai";
 
 const baseURL =
   process.env.GITHUB_MODELS_BASE_URL || "https://models.inference.ai.azure.com";
-const apiKey = process.env.GITHUB_TOKEN || "";
+// const apiKey = process.env.GITHUB_TOKEN || "";
+const apiKey = process.env.GITHUB_TOKEN ;
 
-export const openai = new OpenAI({ baseURL, apiKey });
+const enabled = !!apiKey;
+const openai = enabled ? new OpenAI({ baseURL, apiKey }) : null;
+
+function ensureEnabled() {
+  if (!enabled) throw new Error("AI disabled: missing GITHUB_TOKEN");
+}
 
 export async function chatSimple({
   model,
@@ -12,6 +18,7 @@ export async function chatSimple({
   temperature = 0,
   maxTokens,
 } = {}) {
+  ensureEnabled();
   const usedModel = model || process.env.CHAT_MODEL || "gpt-4o-mini";
   const resp = await openai.chat.completions.create({
     model: usedModel,
